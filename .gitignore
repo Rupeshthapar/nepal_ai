@@ -1,0 +1,49 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =====================
+# Virtual Environment
+# =====================
+nepal-venv/
+venv/
+env/
+.venv/
+
+# =====================
+# Environment variables
+# =====================
+.env
+.env.*
+!.env.example
+
+# =====================
+# Data & ML artifacts
+# =====================
+data/
+datasets/
+*.csv
+*.json
+*.parquet
+
+# Model files (optional - ignore if large)
+#*.pt
+#*.pth
+#*.bin
+#*.model
+
+# =====================
+# Logs
+# =====================
+*.log
+
+# =====================
+# IDE / system files
+# =====================
+.vscode/
+.idea/
+.DS_Store
